@@ -2,11 +2,37 @@
 
 # Kamphon Prayoonhan 👋 Safeiooi
 
-I build web apps, desktop widgets and workflow tools. With MarkerTrader, I can keep an eye on gold prices while working in another window.
+I build web apps, desktop widgets and workflow tools. My team tools help people find answers in manuals and handle bookings from a LINE chat.
 
-สวัสดีครับ ผมทำเว็บแอป วิดเจ็ตเดสก์ท็อป และเครื่องมือช่วยลดงานซ้ำ อย่าง MarkerTrader ก็ช่วยให้ดูราคาทองได้ระหว่างทำงานในหน้าต่างอื่น
+สวัสดีครับ ผมทำเว็บแอป วิดเจ็ตเดสก์ท็อป และเครื่องมือช่วยลดงานซ้ำ เครื่องมือที่ผมทำช่วยให้ทีมค้นคำตอบจากคู่มือ และช่วยให้ลูกค้าจองสนามได้จากแชท LINE
 
 **[Explore my portfolio · ดูพอร์ตและภาพผลงาน](https://kamphon-portfolio.kamphon203.workers.dev/#projects)**
+
+## Knowledge & automation · เครื่องมือค้นความรู้และลดงานซ้ำ
+
+<p>
+  <a href="assets/peak-knowledge-home-search.webp"><img src="assets/peak-knowledge-home-search.webp" width="360" align="top" alt="PEAK Knowledge search page with shortcuts to the AI assistant, lessons and wiki · หน้าค้นคู่มือ PEAK พร้อมทางเข้า AI บทเรียน และวิกิ" /></a>
+  <a href="assets/line-oa-workflow-cover.webp"><img src="assets/line-oa-workflow-cover.webp" width="360" align="top" alt="Three LINE OA screens showing a badminton court’s booking menu, rules and booking summary · เมนูจองสนาม กติกา และสรุปยอดจองใน LINE" /></a>
+</p>
+
+**PEAK Knowledge** · Live library · เปิดใช้แล้ว
+
+Find the relevant manual, article or lesson in one search. ค้นคู่มือ บทความ หรือบทเรียนการใช้ PEAK ได้จากหน้าเดียว [Open the library · ลองค้นคู่มือ](https://peaklearning.space-z.ai/)
+
+**LINE OA court booking** · Published case study · มีตัวอย่างการใช้งาน
+
+Players check prices and book from the chat. The booking flow checks for overlapping slots. ผู้เล่นดูราคาและจองสนามใน LINE ได้เลย ระบบตรวจเวลาที่ซ้อนกันก่อนบันทึก [View the case study · ดูตัวอย่างเมนูจองสนาม](https://kamphon-portfolio.kamphon203.workers.dev/#projects)
+
+| Project & status · ผลงานและสถานะ | How it helps · ปัญหาที่แก้ |
+| --- | --- |
+| **[ASC Hub](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)**<br>Team sign-in · เข้าสู่ระบบสำหรับทีม | Support staff can search manuals and check the sources behind an AI answer. The ASCZai implementation also reads Thai and English screenshots.<br>ทีมซัพพอร์ตค้นคู่มือและเปิดดูที่มาของคำตอบ AI ได้ ส่วนเวอร์ชัน ASCZai อ่านข้อความไทยและอังกฤษจากภาพหน้าจอได้ด้วย |
+| **ASC Case Guide**<br>Internal prototype deployed · เผยแพร่ต้นแบบให้ทีมแล้ว | A checklist guides staff from intake to follow-up and points to the manual for each step.<br>เจ้าหน้าที่ไล่ขั้นตอนตั้งแต่รับเคสจนถึงติดตามผลได้ พร้อมเปิดคู่มือที่ตรงกับแต่ละงาน |
+| **AppSheet voting & score tally**<br>Built · พัฒนาแล้ว | Collects votes and shows totals in one view, saving the organiser a manual count.<br>รวบรวมคำตอบและสรุปคะแนนในหน้าเดียว ผู้จัดจึงตรวจผลได้โดยไม่ต้องนับทีละคำตอบ |
+| **LINE Bot × Google Drive**<br>Workflow designed · ออกแบบขั้นตอนแล้ว | Sends links from an organised Drive folder back into LINE so people can retrieve the file they need.<br>จัดไฟล์ไว้ในโฟลเดอร์ Drive แล้วส่งลิงก์กลับเข้า LINE ช่วยให้ผู้ใช้หาไฟล์เจอโดยไม่ต้องไล่ย้อนหลายแชท |
+| **AI-assisted meeting preparation**<br>Exploring · กำลังทดลอง | Exploring how AI can help with the work that goes into preparing a meeting.<br>กำลังทดลองใช้ AI ช่วยงานเตรียมประชุม |
+| **Price Ticker Overlay**<br>Desktop walkthrough · มีภาพตัวอย่างบนเดสก์ท็อป | A floating strip keeps selected prices in view while you work in another app.<br>แถบราคาลอยบนหน้าจอช่วยให้ติดตามสินทรัพย์ที่เลือกได้โดยไม่ต้องสลับกลับไปดูกราฟ |
+
+[See the walkthroughs and screenshots · ดูตัวอย่างการใช้งานและภาพหน้าจอ](https://kamphon-portfolio.kamphon203.workers.dev/#projects)
 
 ## MarkerTrader Widget Studio
 
@@ -22,21 +48,9 @@ Pick an asset, choose a red panda or snow leopard, and give price moves their ow
 
 ## Featured apps · เว็บแอปที่ลองใช้ได้
 
-<p>
-  <a href="https://nihongoquest.kimi.place/"><img src="assets/nihongo-quest.webp" width="48%" alt="Nihongo Quest — Japanese learning path with Thai translations · เส้นทางเรียนภาษาญี่ปุ่น" /></a>
-  <a href="https://rainbow-tapioca-048f17.netlify.app/"><img src="assets/hair-studio.webp" width="48%" alt="Hair Studio — customer booking page · หน้าจองคิวร้านทำผม" /></a>
-</p>
-
-### Nihongo Quest 🐈
-
-**Live · เปิดให้ลองเรียน**  
-Learning Japanese on your own can leave you wondering what to study next. A six-stage path from beginner to N1 gives you a next lesson, flashcards with Thai meanings and quizzes that earn XP.
-
-เวลาเรียนญี่ปุ่นด้วยตัวเอง บางทีก็ไม่รู้จะไปบทไหนต่อ แอปนี้แบ่งเส้นทางเป็น 6 ช่วง ตั้งแต่เริ่มต้นถึง N1 มีบัตรคำพร้อมคำแปลไทยและควิซเก็บ XP ให้ทบทวนไปทีละบท
-
-[Try a lesson · ลองเรียน](https://nihongoquest.kimi.place/)
-
 ### สวยครบ Hair Studio 💇
+
+<a href="https://rainbow-tapioca-048f17.netlify.app/"><img src="assets/hair-studio.webp" width="460" alt="Hair Studio customer booking page · หน้าจองคิวร้านทำผม" /></a>
 
 **Booking site live as คิวดี · เปิดเว็บจองคิวในชื่อ “คิวดี” แล้ว**  
 Customers choose a service, stylist and time. A pending request holds the slot while staff review it, so two people can’t book the same stylist at the same time.
@@ -54,20 +68,7 @@ Employees can clock in, read payslips and request leave in one place. Before a r
 
 [Explore with sample data · ลองใช้ด้วยข้อมูลตัวอย่าง](https://siamnext-people.vercel.app/?mode=demo)
 
-## Knowledge & automation · เครื่องมือค้นความรู้และลดงานซ้ำ
-
-| Project & status · ผลงานและสถานะ | How it helps · ปัญหาที่แก้ |
-| --- | --- |
-| **[ASC Hub](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)**<br>Team sign-in · เข้าสู่ระบบสำหรับทีม | Support staff can search manuals and check the sources behind an AI answer. The ASCZai implementation also reads Thai and English screenshots.<br>ทีมซัพพอร์ตค้นคู่มือและเปิดดูที่มาของคำตอบ AI ได้ ส่วนเวอร์ชัน ASCZai อ่านข้อความไทยและอังกฤษจากภาพหน้าจอได้ด้วย |
-| **PEAK Knowledge**<br>Published web page · เผยแพร่หน้าเว็บแล้ว | One searchable library brings together manuals, articles and lessons on PEAK.<br>รวมคู่มือ บทความ และบทเรียนการใช้ PEAK ให้ค้นจากหน้าเดียว [View the library · ดูคลังความรู้](https://peaklearning.space-z.ai/) |
-| **ASC Case Guide**<br>Internal prototype deployed · เผยแพร่ต้นแบบให้ทีมแล้ว | A checklist guides staff from intake to follow-up and points to the manual for each step.<br>เจ้าหน้าที่ไล่ขั้นตอนตั้งแต่รับเคสจนถึงติดตามผลได้ พร้อมเปิดคู่มือที่ตรงกับแต่ละงาน |
-| **LINE OA court booking**<br>Published case study · มีภาพสาธิต | Players can check prices and book a court in LINE. The booking flow checks for overlapping slots before saving a reservation.<br>ผู้เล่นดูราคาและจองสนามใน LINE ได้เลย ระบบตรวจเวลาที่ซ้อนกันก่อนบันทึก |
-| **AppSheet voting & score tally**<br>Built · พัฒนาแล้ว | Collects votes and shows totals in one view, saving the organiser a manual count.<br>รวบรวมคำตอบและสรุปคะแนนในหน้าเดียว ผู้จัดจึงตรวจผลได้โดยไม่ต้องนับทีละคำตอบ |
-| **LINE Bot × Google Drive**<br>Workflow designed · ออกแบบขั้นตอนแล้ว | Sends links from an organised Drive folder back into LINE so people can retrieve the file they need.<br>จัดไฟล์ไว้ในโฟลเดอร์ Drive แล้วส่งลิงก์กลับเข้า LINE ช่วยให้ผู้ใช้หาไฟล์เจอโดยไม่ต้องไล่ย้อนหลายแชท |
-| **AI-assisted meeting preparation**<br>Exploring · กำลังทดลอง | Exploring how AI can help with the work that goes into preparing a meeting.<br>กำลังทดลองใช้ AI ช่วยงานเตรียมประชุม |
-| **Price Ticker Overlay**<br>Desktop walkthrough · มีภาพตัวอย่างบนเดสก์ท็อป | A floating strip keeps selected prices in view while you work in another app.<br>แถบราคาลอยบนหน้าจอช่วยให้ติดตามสินทรัพย์ที่เลือกได้โดยไม่ต้องสลับกลับไปดูกราฟ |
-
-[See the walkthroughs and screenshots · ดูตัวอย่างการใช้งานและภาพหน้าจอ](https://kamphon-portfolio.kamphon203.workers.dev/#projects)
+## More work · ผลงานอื่น ๆ
 
 <details>
 <summary><strong>More published websites · เว็บชุมชน ธุรกิจ และงานอสังหาฯ ที่เผยแพร่แล้ว</strong></summary>
@@ -93,6 +94,18 @@ Employees can clock in, read payslips and request leave in one place. Before a r
 - [What can hold up a home sale? · จะขายบ้านแต่ขายไม่ได้ ติดอะไรนะ](https://drive.google.com/file/d/1b4BsMabp4SFESSE0oygtX04QWHH3gu9w/view)
 
 </details>
+
+### Nihongo Quest 🐈
+
+<a href="https://nihongoquest.kimi.place/"><img src="assets/nihongo-quest.webp" width="460" alt="Nihongo Quest learning path and Japanese lessons · เส้นทางเรียนภาษาญี่ปุ่นใน Nihongo Quest" /></a>
+
+**Live · เปิดให้ลองเรียน**
+
+Learning Japanese on your own can leave you wondering what to study next. A six-stage path from beginner to N1 gives you a next lesson, flashcards with Thai meanings and quizzes that earn XP.
+
+เวลาเรียนญี่ปุ่นด้วยตัวเอง บางทีก็ไม่รู้จะไปบทไหนต่อ แอปนี้แบ่งเส้นทางเป็น 6 ช่วง ตั้งแต่เริ่มต้นถึง N1 มีบัตรคำพร้อมคำแปลไทยและควิซเก็บ XP ให้ทบทวนไปทีละบท
+
+[Try a lesson · ลองเรียน](https://nihongoquest.kimi.place/)
 
 ---
 
