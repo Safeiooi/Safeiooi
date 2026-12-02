@@ -71,7 +71,7 @@ I start with the real problem, map the steps, then connect the right tools — R
     <td width="50%" valign="top">
       <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=automation"><img src="assets/featured/line-oa.webp" alt="Three LINE OA screens: booking menu, rules and booking summary · เมนูจองสนาม กติกา และสรุปยอดจองใน LINE"></a>
       <h3>LINE OA & Workflow Automation</h3>
-      <sub><b>Case study · กรณีศึกษา</b> · LINE OA · Apps Script · Sheets · Drive</sub>
+      <sub><b>Live · ใช้งานได้จริง</b> · LINE OA · Apps Script · Sheets · Drive</sub>
       <p>Players check prices and book a court from the LINE chat. A Cloudflare Worker verifies each event, Google Sheets stays the back office, and summaries arrive automatically.<br>จองสนามได้จากแชท LINE ระบบตรวจช่วงเวลาซ้อนก่อนบันทึก เจ้าของดูแลข้อมูลใน Google Sheets และได้รับสรุปยอดอัตโนมัติ</p>
       <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=automation">See the screens and flow</a>
     </td>
