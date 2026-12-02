@@ -1,84 +1,151 @@
 ![Fireworks over the river. Happy New Year 2027 · สวัสดีปีใหม่ ๒๕๗๐](assets/new-year-2027.png)
 
-# Kamphon Prayoonhan 👋 Safeiooi
+<h1 align="center">Kamphon Prayoonhan · Safeiooi 👋</h1>
 
-I build web apps, desktop widgets and workflow tools. My team tools help people find answers in manuals and handle bookings from a LINE chat.
-
-สวัสดีครับ ผมทำเว็บแอป วิดเจ็ตเดสก์ท็อป และเครื่องมือช่วยลดงานซ้ำ เครื่องมือที่ผมทำช่วยให้ทีมค้นคำตอบจากคู่มือ และช่วยให้ลูกค้าจองสนามได้จากแชท LINE
-
-**[Explore my portfolio · ดูพอร์ตและภาพผลงาน](https://kamphon-portfolio.kamphon203.workers.dev/#projects)**　·　**[44 GitHub Copilot prompts · คำสั่งสร้างแอป ไอคอน และภาพผลงาน](https://github.com/Safeiooi/Safeiooi/blob/main/copilot/README.md)**
-
-## Knowledge & automation · เครื่องมือค้นความรู้และลดงานซ้ำ
-
-<p>
-  <a href="assets/peak-knowledge-home-search.webp"><img src="assets/peak-knowledge-home-search.webp" width="360" align="top" alt="PEAK Knowledge search page with shortcuts to the AI assistant, lessons and wiki · หน้าค้นคู่มือ PEAK พร้อมทางเข้า AI บทเรียน และวิกิ" /></a>
-  <a href="assets/line-oa-workflow-cover.webp"><img src="assets/line-oa-workflow-cover.webp" width="360" align="top" alt="Three LINE OA screens showing a badminton court’s booking menu, rules and booking summary · เมนูจองสนาม กติกา และสรุปยอดจองใน LINE" /></a>
+<p align="center">
+  <strong>AI & Workflow Automation Developer</strong> · Web apps · LINE OA · Desktop widgets<br>
+  ทำเว็บแอป ระบบอัตโนมัติบน LINE และเครื่องมือ AI ที่ช่วยให้งานซ้ำ ๆ หายไป
 </p>
 
-**PEAK Knowledge** · Live library · เปิดใช้แล้ว
+<p align="center">
+  <a href="https://kamphon-portfolio.kamphon203.workers.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-191d27?style=for-the-badge&logo=cloudflareworkers&logoColor=c9f36e"></a>
+  <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects"><img alt="All 19 projects" src="https://img.shields.io/badge/All_19_projects-c9f36e?style=for-the-badge&logo=bookstack&logoColor=191d27"></a>
+  <a href="https://www.linkedin.com/in/kamphon-paryoonhan-754988209/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:kamphon203@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-Find the relevant manual, article or lesson in one search. ค้นคู่มือ บทความ หรือบทเรียนการใช้ PEAK ได้จากหน้าเดียว [Open the library · ลองค้นคู่มือ](https://peaklearning.space-z.ai/)
+I start with the real problem, map the steps, then connect the right tools — React and Cloudflare Workers for apps, LINE OA and Google Workspace for everyday automation, and AI where it saves time. Today I work as an accounting software consultant for SME customers, and I am moving into full-stack and AI automation development.
 
-**LINE OA court booking** · Published case study · มีตัวอย่างการใช้งาน
+ผมเริ่มจากฟังปัญหาหน้างาน วางขั้นตอน แล้วเลือกเครื่องมือให้พอดี ทั้งเว็บแอปด้วย React และ Cloudflare Workers งานอัตโนมัติบน LINE OA กับ Google Workspace และใช้ AI ในจุดที่ช่วยประหยัดเวลาได้จริง ตอนนี้ทำงานเป็น Accounting Software Consultant ดูแลลูกค้า SME และกำลังมุ่งสู่สาย Full-stack / AI Automation Developer
 
-Players check prices and book from the chat. The booking flow checks for overlapping slots. ผู้เล่นดูราคาและจองสนามใน LINE ได้เลย ระบบตรวจเวลาที่ซ้อนกันก่อนบันทึก [View the case study · ดูตัวอย่างเมนูจองสนาม](https://kamphon-portfolio.kamphon203.workers.dev/#projects)
+## Tech stack · เครื่องมือที่ใช้
 
-| Project & status · ผลงานและสถานะ | How it helps · ปัญหาที่แก้ |
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8">
+  <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-f38020?style=flat-square&logo=cloudflareworkers&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1c1c1c?style=flat-square&logo=supabase&logoColor=3ecf8e">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white">
+</p>
+<p>
+  <img alt="LINE OA" src="https://img.shields.io/badge/LINE_OA-06c755?style=flat-square&logo=line&logoColor=white">
+  <img alt="Google Apps Script" src="https://img.shields.io/badge/Apps_Script-4285f4?style=flat-square&logo=googleappsscript&logoColor=white">
+  <img alt="Google Sheets" src="https://img.shields.io/badge/Google_Sheets-34a853?style=flat-square&logo=googlesheets&logoColor=white">
+  <img alt="AppSheet" src="https://img.shields.io/badge/AppSheet-1a73e8?style=flat-square&logo=google&logoColor=white">
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-ea4b71?style=flat-square&logo=n8n&logoColor=white">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white">
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-1e1e1e?style=flat-square&logo=figma&logoColor=f24e1e">
+</p>
+
+## Featured work · ผลงานเด่น
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai"><img src="assets/featured/asc-hub.webp" alt="ASC Hub AI workspace asking what to search or analyse · หน้าถาม AI ของ ASC Hub"></a>
+      <h3>ASC Hub · AI knowledge assistant</h3>
+      <sub><b>Team sign-in · ใช้ภายในทีม</b> · Next.js · Supabase · RAG · OCR</sub>
+      <p>Support staff ask a question and get an answer from the team’s manuals, with a citation they can open to check it. The ASCZai implementation also reads Thai and English text in screenshots.<br>ทีมซัพพอร์ตถามแล้วได้คำตอบจากคู่มือของทีม พร้อมแหล่งอ้างอิงให้เปิดตรวจ และอ่านข้อความไทย–อังกฤษจากภาพหน้าจอได้</p>
+      <a href="https://github.com/Safeiooi/ASCZai">Source (ASCZai)</a> · <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai">Walkthrough video</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://siamnext-people.vercel.app/?mode=demo"><img src="assets/featured/siamnext-people.webp" alt="SiamNext People HR dashboard with headcount and leave requests · หน้าภาพรวม HR"></a>
+      <h3>SiamNext People · HR system</h3>
+      <sub><b>Live demo · มีเดโมให้ลอง</b> · React · TypeScript · SQLite</sub>
+      <p>Employees clock in at the office or from home, request leave and view payslips. Before a request reaches HR, the form counts working days and checks overlaps and remaining leave.<br>พนักงานลงเวลา ยื่นลา และดูสลิปเงินเดือนในที่เดียว ระบบเช็กวันทำงาน วันลาซ้อน และสิทธิ์คงเหลือก่อนส่งให้ HR</p>
+      <a href="https://siamnext-people.vercel.app/?mode=demo">Try the demo</a> · <a href="https://github.com/Safeiooi/siamnext-people">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://marker-trader-studio.vercel.app/"><img src="assets/featured/marker-trader.webp" alt="Marker Trader red panda gold widget and snow leopard FX widget · วิดเจ็ตราคาทองและค่าเงิน"></a>
+      <h3>Marker Trader Widget Studio</h3>
+      <sub><b>Live · free Windows download</b> · Web studio · Windows widget</sub>
+      <p>Design a price card for gold, FX, stocks or crypto, give it a red panda or snow leopard, and float it beside your work on Windows.<br>แต่งการ์ดราคาทอง ค่าเงิน หุ้น หรือคริปโต เลือกแพนด้าแดงหรือเสือดาวหิมะ แล้วปักวิดเจ็ตไว้ข้างหน้าต่างงาน</p>
+      <a href="https://marker-trader-studio.vercel.app/">Open the studio</a> · <a href="https://marker-trader-studio.vercel.app/downloads/MarkerTrader-Windows-x64.exe">Windows x64 (.exe)</a> · <a href="https://github.com/Safeiooi/widget-marker-trader">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=automation"><img src="assets/featured/line-oa.webp" alt="Three LINE OA screens: booking menu, rules and booking summary · เมนูจองสนาม กติกา และสรุปยอดจองใน LINE"></a>
+      <h3>LINE OA & Workflow Automation</h3>
+      <sub><b>Case study · กรณีศึกษา</b> · LINE OA · Apps Script · Sheets · Drive</sub>
+      <p>Players check prices and book a court from the LINE chat. A Cloudflare Worker verifies each event, Google Sheets stays the back office, and summaries arrive automatically.<br>จองสนามได้จากแชท LINE ระบบตรวจช่วงเวลาซ้อนก่อนบันทึก เจ้าของดูแลข้อมูลใน Google Sheets และได้รับสรุปยอดอัตโนมัติ</p>
+      <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=automation">See the screens and flow</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rainbow-tapioca-048f17.netlify.app/"><img src="assets/featured/hair-studio.webp" alt="Hair salon booking page · หน้าจองคิวร้านทำผม"></a>
+      <h3>สวยครบ Hair Studio · booking + back office</h3>
+      <sub><b>Live · ใช้งานได้จริง</b> · React · Supabase · LINE Login · Sheets</sub>
+      <p>Customers pick a service, stylist and time. A pending request holds the slot while the salon reviews it, so two people can’t book the same stylist at once.<br>ลูกค้าเลือกบริการ ช่าง และเวลาเอง ระบบกันช่วงเวลาไว้ระหว่างรอร้านยืนยัน ลดปัญหาคิวซ้อน</p>
+      <a href="https://rainbow-tapioca-048f17.netlify.app/">Visit the booking site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://peakervillage.space-z.ai/#/"><img src="assets/featured/feedback-peaker.webp" alt="Feedback Peaker community home page · หน้าแรกแพลตฟอร์มชุมชน"></a>
+      <h3>Feedback Peaker · community voice</h3>
+      <sub><b>Live · ใช้งานได้จริง</b> · Map · Filters · Admin dashboard</sub>
+      <p>Residents report a problem, share an idea or give praise, find it on a village map and follow its status.<br>ลูกบ้านแจ้งปัญหา เสนอไอเดีย หรือชื่นชม ดูตำแหน่งบนแผนที่ และติดตามสถานะได้</p>
+      <a href="https://peakervillage.space-z.ai/#/">Open the community site</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://kamphon-portfolio.kamphon203.workers.dev/projects"><b>→ Browse all 19 projects with filters · ดูผลงานทั้งหมดพร้อมตัวกรอง</b></a></p>
+
+## Open source · โค้ดที่เปิดให้ดู
+
+| Repository | What it is · คืออะไร |
 | --- | --- |
-| **[ASC Hub](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)**<br>Team sign-in · เข้าสู่ระบบสำหรับทีม | Support staff can search manuals and check the sources behind an AI answer. The ASCZai implementation also reads Thai and English screenshots.<br>ทีมซัพพอร์ตค้นคู่มือและเปิดดูที่มาของคำตอบ AI ได้ ส่วนเวอร์ชัน ASCZai อ่านข้อความไทยและอังกฤษจากภาพหน้าจอได้ด้วย |
-| **ASC Case Guide**<br>Internal prototype deployed · เผยแพร่ต้นแบบให้ทีมแล้ว | A checklist guides staff from intake to follow-up and points to the manual for each step.<br>เจ้าหน้าที่ไล่ขั้นตอนตั้งแต่รับเคสจนถึงติดตามผลได้ พร้อมเปิดคู่มือที่ตรงกับแต่ละงาน |
-| **AppSheet voting & score tally**<br>Built · พัฒนาแล้ว | Collects votes and shows totals in one view, saving the organiser a manual count.<br>รวบรวมคำตอบและสรุปคะแนนในหน้าเดียว ผู้จัดจึงตรวจผลได้โดยไม่ต้องนับทีละคำตอบ |
-| **LINE Bot × Google Drive**<br>Workflow designed · ออกแบบขั้นตอนแล้ว | Sends links from an organised Drive folder back into LINE so people can retrieve the file they need.<br>จัดไฟล์ไว้ในโฟลเดอร์ Drive แล้วส่งลิงก์กลับเข้า LINE ช่วยให้ผู้ใช้หาไฟล์เจอโดยไม่ต้องไล่ย้อนหลายแชท |
-| **AI-assisted meeting preparation**<br>Exploring · กำลังทดลอง | Exploring how AI can help with the work that goes into preparing a meeting.<br>กำลังทดลองใช้ AI ช่วยงานเตรียมประชุม |
-| **Price Ticker Overlay**<br>Desktop walkthrough · มีภาพตัวอย่างบนเดสก์ท็อป | A floating strip keeps selected prices in view while you work in another app.<br>แถบราคาลอยบนหน้าจอช่วยให้ติดตามสินทรัพย์ที่เลือกได้โดยไม่ต้องสลับกลับไปดูกราฟ |
+| [**widget-marker-trader**](https://github.com/Safeiooi/widget-marker-trader) | Web studio for price widgets plus a floating Windows widget.<br>สตูดิโอแต่งวิดเจ็ตราคาบนเว็บ และวิดเจ็ตลอยบน Windows |
+| [**siamnext-people**](https://github.com/Safeiooi/siamnext-people) | HR system for attendance, leave, payroll and hiring, with a sample-data demo.<br>ระบบ HR ลงเวลา ลา เงินเดือน และสรรหา พร้อมเดโมข้อมูลตัวอย่าง |
+| [**ASCZai**](https://github.com/Safeiooi/ASCZai) | RAG assistant with citations, Thai OCR, provider switching and daily quotas.<br>ผู้ช่วย AI แบบ RAG พร้อมแหล่งอ้างอิง OCR ภาษาไทย สลับผู้ให้บริการ AI และโควตารายวัน |
+| [**Myproject** · Helpdesk Dashboard](https://github.com/Safeiooi/Myproject) | A single-file, offline ticket tracker for small support teams.<br>แดชบอร์ดติดตามเคสซัพพอร์ตแบบไฟล์เดียว ใช้งานออฟไลน์ได้ |
+| [**44 Copilot prompts**](copilot/README.md) | Ready-to-copy briefs for dashboards, Windows tools, mini apps and visuals.<br>คลังคำสั่งพร้อมคัดลอกสำหรับสร้างแดชบอร์ด เครื่องมือ Windows แอปเล็ก และภาพประกอบ |
 
-[See the walkthroughs and screenshots · ดูตัวอย่างการใช้งานและภาพหน้าจอ](https://kamphon-portfolio.kamphon203.workers.dev/#projects)
-
-## MarkerTrader Widget Studio
-
-[![Marker Trader · Red panda gold widget and snow leopard FX widget · วิดเจ็ตราคาทองและค่าเงิน](assets/marker-trader-cover.webp)](https://github.com/Safeiooi/widget-marker-trader)
-
-**Live web studio · Free Windows download · เปิดใช้บนเว็บและดาวน์โหลด Windows ได้ฟรี**
-
-Pick an asset, choose a red panda or snow leopard, and give price moves their own visual effects. Keep the widget on your desktop while you work, or open the market overview to see the chart and watchlist together.
-
-เลือกสินทรัพย์ที่อยากติดตาม แต่งวิดเจ็ตด้วยแพนด้าแดงหรือเสือดาวหิมะ แล้วตั้งเอฟเฟกต์แยกตอนราคาขึ้นและลงได้ วางวิดเจ็ตไว้บนเดสก์ท็อประหว่างทำงาน หรือเปิดหน้าภาพรวมตลาดเพื่อดูกราฟพร้อมรายการที่ติดตาม
-
-[Open Widget Studio · แต่งวิดเจ็ตบนเว็บ](https://marker-trader-studio.vercel.app/)　·　[Free Windows x64 download (.exe) · ดาวน์โหลดฟรี](https://marker-trader-studio.vercel.app/downloads/MarkerTrader-Windows-x64.exe)　·　[Source & gallery · ซอร์สและภาพหน้าจอ](https://github.com/Safeiooi/widget-marker-trader)
-
-<a href="https://marker-trader-studio.vercel.app/"><img src="assets/marker-trader-studio.webp" width="780" alt="MarkerTrader Widget Studio with an NVDA red panda widget and appearance controls · หน้าปรับแต่งวิดเจ็ตแพนด้าแดงสำหรับติดตามราคา NVDA" /></a>
-
-## Featured apps · เว็บแอปที่ลองใช้ได้
-
-### สวยครบ Hair Studio 💇
-
-<a href="https://rainbow-tapioca-048f17.netlify.app/"><img src="assets/hair-studio.webp" width="460" alt="Hair Studio customer booking page · หน้าจองคิวร้านทำผม" /></a>
-
-**Booking site live as คิวดี · เปิดเว็บจองคิวในชื่อ “คิวดี” แล้ว**  
-Customers choose a service, stylist and time. A pending request holds the slot while staff review it, so two people can’t book the same stylist at the same time.
-
-ลูกค้าเลือกบริการ ช่าง และเวลาได้เอง เมื่อมีคำขอจอง ระบบจะกันช่วงเวลานั้นไว้ระหว่างรอร้านยืนยัน ช่วยลดปัญหานัดช่างคนเดียวกันซ้อนคิว
-
-[Visit the booking site · ดูหน้าจองคิว](https://rainbow-tapioca-048f17.netlify.app/)
-
-### SiamNext People 🗓️
-
-**Live demo · เปิดให้ทดลองใช้แล้ว**  
-Employees can clock in, read payslips and request leave in one place. Before a request reaches HR, the form counts working days, checks for overlapping dates and looks up the applicant’s own leave balance.
-
-พนักงานลงเวลา ดูสลิปเงินเดือน และยื่นลาได้ในที่เดียว ก่อนส่งคำขอให้ HR แบบฟอร์มจะนับเฉพาะวันทำงาน ตรวจว่าวันลาซ้อนกันไหม และเช็กสิทธิ์คงเหลือของคนที่ยื่นคำขอ
-
-[Explore with sample data · ลองใช้ด้วยข้อมูลตัวอย่าง](https://siamnext-people.vercel.app/?mode=demo)
+Work that touches internal company data stays in private repositories and appears in the portfolio as screenshots and write-ups instead.<br>
+งานที่เกี่ยวกับข้อมูลภายในองค์กรเก็บไว้ใน repo ส่วนตัว และแสดงในพอร์ตเป็นภาพกับคำอธิบายแทน
 
 ## More work · ผลงานอื่น ๆ
 
 <details>
-<summary><strong>More published websites · เว็บชุมชน ธุรกิจ และงานอสังหาฯ ที่เผยแพร่แล้ว</strong></summary>
+<summary><strong>Knowledge & automation tools · เครื่องมือค้นความรู้และลดงานซ้ำ</strong></summary>
+
+<br>
+<a href="https://peaklearning.space-z.ai/"><img src="assets/peak-knowledge-home-search.webp" width="420" alt="PEAK Knowledge search page with shortcuts to the AI assistant, lessons and wiki · หน้าค้นคู่มือ PEAK พร้อมทางเข้า AI บทเรียน และวิกิ"></a>
+
+| Project & status · ผลงานและสถานะ | How it helps · ปัญหาที่แก้ |
+| --- | --- |
+| **[PEAK Knowledge](https://peaklearning.space-z.ai/)**<br>Live library · เปิดใช้แล้ว | Find the relevant manual, article or lesson in one search.<br>ค้นคู่มือ บทความ หรือบทเรียนการใช้ PEAK ได้จากหน้าเดียว |
+| **ASC Case Guide**<br>Internal prototype · ใช้ภายในทีม | An eight-step checklist guides staff from intake to follow-up and points to the manual for each step.<br>เช็กลิสต์ 8 ขั้น พาเจ้าหน้าที่จากรับเคสถึงติดตามผล พร้อมเปิดคู่มือที่ตรงกับแต่ละงาน |
+| **LINE Court Booking Bot**<br>Case study · กรณีศึกษา | LINE → Cloudflare Worker (signature check) → Apps Script → Google Sheets, with a lock against double bookings and scheduled reports.<br>LINE → Cloudflare Worker ตรวจลายเซ็น → Apps Script → Google Sheets มีระบบกันจองซ้อนและรายงานตามรอบ |
+| **AppSheet voting & score tally**<br>Built · พัฒนาแล้ว | Collects votes and shows totals in one view, saving the organiser a manual count.<br>รวบรวมคำตอบและสรุปคะแนนในหน้าเดียว ไม่ต้องนับทีละคำตอบ |
+| **LINE Bot × Google Drive**<br>Workflow designed · ออกแบบขั้นตอนแล้ว | Sends links from an organised Drive folder back into LINE so people can retrieve the file they need.<br>ส่งลิงก์จากโฟลเดอร์ Drive กลับเข้า LINE ช่วยให้หาไฟล์เจอโดยไม่ต้องไล่ย้อนแชท |
+| **Price Ticker Overlay**<br>Desktop walkthrough · มีภาพตัวอย่าง | A floating strip keeps selected prices in view while you work in another app.<br>แถบราคาลอยบนหน้าจอ ติดตามสินทรัพย์ที่เลือกได้โดยไม่ต้องสลับไปดูกราฟ |
+| **AI-assisted meeting preparation**<br>Exploring · กำลังทดลอง | Exploring how AI can help with the work that goes into preparing a meeting.<br>กำลังทดลองใช้ AI ช่วยงานเตรียมประชุม |
+
+</details>
+
+<details>
+<summary><strong>Learning app · แอปเรียนภาษา</strong></summary>
+
+<br>
+<a href="https://nihongoquest.kimi.place/"><img src="assets/nihongo-quest.webp" width="420" alt="Nihongo Quest learning path and Japanese lessons · เส้นทางเรียนภาษาญี่ปุ่นใน Nihongo Quest"></a>
+
+**[Nihongo Quest](https://nihongoquest.kimi.place/)** · Live · เปิดให้ลองเรียน — a six-stage path from beginner to N1, flashcards with Thai meanings and quizzes that earn XP.<br>
+เส้นทาง 6 ช่วงตั้งแต่เริ่มต้นถึง N1 มีบัตรคำพร้อมคำแปลไทยและควิซเก็บ XP
+
+</details>
+
+<details>
+<summary><strong>Published websites · เว็บชุมชน ธุรกิจ และงานอสังหาฯ ที่เผยแพร่แล้ว</strong></summary>
 
 | Website · เว็บไซต์ | What visitors can do · ใช้ทำอะไร |
 | --- | --- |
-| [Kamphon Portfolio](https://kamphon-portfolio.kamphon203.workers.dev/) | Browse bilingual case studies and walkthroughs. A content manager lets me update the copy and images as projects evolve.<br>ดูกรณีศึกษาและภาพสาธิตได้สองภาษา ผมอัปเดตเนื้อหาและภาพผ่านระบบจัดการพอร์ตได้เมื่อแต่ละงานมีความคืบหน้า |
-| [Feedback Peaker](https://peakervillage.space-z.ai/#/) | Report a local issue, find it on a map and follow its status.<br>แจ้งปัญหาในชุมชน ดูตำแหน่งบนแผนที่ และติดตามสถานะ |
+| [Kamphon Portfolio](https://kamphon-portfolio.kamphon203.workers.dev/) | Browse bilingual case studies and walkthroughs; a small CMS on Cloudflare D1 keeps the content up to date.<br>ดูกรณีศึกษาและภาพสาธิตได้สองภาษา อัปเดตเนื้อหาผ่านระบบจัดการบน Cloudflare D1 |
 | [Prime x Legal](https://kamphon203.wixsite.com/prime-x-legal) | Find property-management and legal services and request a consultation.<br>ดูบริการบริหารนิติบุคคลและกฎหมาย พร้อมช่องทางขอคำปรึกษา |
 | [Prime Property Group](https://prime-property-group.my.canva.site/prime-property-group-co-ltd) | Explore management, accounting and maintenance services in a single Canva site.<br>ดูขอบเขตงานบริหาร บัญชี และบำรุงรักษาอสังหาฯ ได้ในหน้าเดียว |
 | [The Best](https://pggitdev.github.io/ppg-files/thebest.html) | Read the annual meeting agenda alongside its supporting reports.<br>เปิดวาระประชุมใหญ่พร้อมรายงานประกอบได้จากลิงก์เดียว |
@@ -97,17 +164,12 @@ Employees can clock in, read payslips and request leave in one place. Before a r
 
 </details>
 
-### Nihongo Quest 🐈
+## How I work · วิธีทำงาน
 
-<a href="https://nihongoquest.kimi.place/"><img src="assets/nihongo-quest.webp" width="460" alt="Nihongo Quest learning path and Japanese lessons · เส้นทางเรียนภาษาญี่ปุ่นใน Nihongo Quest" /></a>
-
-**Live · เปิดให้ลองเรียน**
-
-Learning Japanese on your own can leave you wondering what to study next. A six-stage path from beginner to N1 gives you a next lesson, flashcards with Thai meanings and quizzes that earn XP.
-
-เวลาเรียนญี่ปุ่นด้วยตัวเอง บางทีก็ไม่รู้จะไปบทไหนต่อ แอปนี้แบ่งเส้นทางเป็น 6 ช่วง ตั้งแต่เริ่มต้นถึง N1 มีบัตรคำพร้อมคำแปลไทยและควิซเก็บ XP ให้ทบทวนไปทีละบท
-
-[Try a lesson · ลองเรียน](https://nihongoquest.kimi.place/)
+**01 Understand · ทำความเข้าใจ** — listen to users and watch the real process · ฟังผู้ใช้และดูขั้นตอนจริง<br>
+**02 Map · วาง Flow** — separate repeats, handoffs and the data that must flow · แยกงานซ้ำ จุดส่งต่อ และข้อมูลที่ต้องไหล<br>
+**03 Build · สร้างและเชื่อม** — pick tools that fit and wire them together · เลือกเครื่องมือที่พอดีแล้วเชื่อมให้ทำงานต่อกัน<br>
+**04 Hand off · ส่งมอบ** — test with real users, then ship docs and a Plan B · ทดสอบกับคนใช้จริง พร้อมคู่มือและแผนสำรอง
 
 ---
 
