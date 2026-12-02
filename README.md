@@ -1,12 +1,24 @@
 ![Fireworks over the river. Happy New Year 2027 · สวัสดีปีใหม่ ๒๕๗๐](assets/new-year-2027.png)
 
-# Hi, I’m Kamphon 👋 สวัสดีจาก Safeiooi
+# Kamphon Prayoonhan 👋 Safeiooi
 
-I build web apps and automate everyday work. I like starting with one question someone actually needs answered, whether it’s “Is my stylist free on Saturday?” or “Which page of the manual explains this?”
+I build web apps, desktop widgets and workflow tools. With MarkerTrader, I can keep an eye on gold prices while working in another window.
 
-ผมทำเว็บแอปและระบบอัตโนมัติ โดยเริ่มจากคำถามที่คนใช้งานเจอจริง เช่น “วันเสาร์ช่างคนนี้ว่างไหม” หรือ “คำตอบนี้อยู่ตรงไหนในคู่มือ” แล้วค่อยเลือกเครื่องมือให้เหมาะกับงาน
+สวัสดีครับ ผมทำเว็บแอป วิดเจ็ตเดสก์ท็อป และเครื่องมือช่วยลดงานซ้ำ อย่าง MarkerTrader ก็ช่วยให้ดูราคาทองได้ระหว่างทำงานในหน้าต่างอื่น
 
 **[Explore my portfolio · ดูพอร์ตและภาพผลงาน](https://kamphon-portfolio.kamphon203.workers.dev/#projects)**
+
+## MarkerTrader Widget Studio
+
+**Live web studio · Free Windows download · เปิดใช้บนเว็บและดาวน์โหลด Windows ได้ฟรี**
+
+Pick an asset, choose a red panda or snow leopard, and give price moves their own visual effects. Keep the widget on your desktop while you work, or open the market overview to see the chart and watchlist together.
+
+เลือกสินทรัพย์ที่อยากติดตาม แต่งวิดเจ็ตด้วยแพนด้าแดงหรือเสือดาวหิมะ แล้วตั้งเอฟเฟกต์แยกตอนราคาขึ้นและลงได้ วางวิดเจ็ตไว้บนเดสก์ท็อประหว่างทำงาน หรือเปิดหน้าภาพรวมตลาดเพื่อดูกราฟพร้อมรายการที่ติดตาม
+
+[Open Widget Studio · แต่งวิดเจ็ตบนเว็บ](https://marker-trader-studio.vercel.app/)　·　[Free Windows x64 download (.exe) · ดาวน์โหลดฟรี](https://marker-trader-studio.vercel.app/downloads/MarkerTrader-Windows-x64.exe)
+
+<a href="https://marker-trader-studio.vercel.app/"><img src="assets/marker-trader-studio.webp" width="780" alt="MarkerTrader Widget Studio with an NVDA red panda widget and appearance controls · หน้าปรับแต่งวิดเจ็ตแพนด้าแดงสำหรับติดตามราคา NVDA" /></a>
 
 ## Featured apps · เว็บแอปที่ลองใช้ได้
 
@@ -49,7 +61,10 @@ Employees can clock in, read payslips and request leave in one place. Before a r
 | **[ASC Hub](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)**<br>Team sign-in · เข้าสู่ระบบสำหรับทีม | Support staff can search manuals and check the sources behind an AI answer. The ASCZai implementation also reads Thai and English screenshots.<br>ทีมซัพพอร์ตค้นคู่มือและเปิดดูที่มาของคำตอบ AI ได้ ส่วนเวอร์ชัน ASCZai อ่านข้อความไทยและอังกฤษจากภาพหน้าจอได้ด้วย |
 | **PEAK Knowledge**<br>Published web page · เผยแพร่หน้าเว็บแล้ว | One searchable library brings together manuals, articles and lessons on PEAK.<br>รวมคู่มือ บทความ และบทเรียนการใช้ PEAK ให้ค้นจากหน้าเดียว [View the library · ดูคลังความรู้](https://peaklearning.space-z.ai/) |
 | **ASC Case Guide**<br>Internal prototype deployed · เผยแพร่ต้นแบบให้ทีมแล้ว | A checklist guides staff from intake to follow-up and points to the manual for each step.<br>เจ้าหน้าที่ไล่ขั้นตอนตั้งแต่รับเคสจนถึงติดตามผลได้ พร้อมเปิดคู่มือที่ตรงกับแต่ละงาน |
-| **LINE OA & Workflow Automation**<br>Published case study · มีภาพสาธิต | People can book a court, check prices or request files from a LINE menu. The court-booking flow checks for overlapping slots before saving the reservation.<br>ผู้ใช้กดเมนู LINE เพื่อจองสนาม ดูราคา หรือขอไฟล์ได้เอง ระบบจองสนามตรวจเวลาที่ซ้อนกันก่อนบันทึก |
+| **LINE OA court booking**<br>Published case study · มีภาพสาธิต | Players can check prices and book a court in LINE. The booking flow checks for overlapping slots before saving a reservation.<br>ผู้เล่นดูราคาและจองสนามใน LINE ได้เลย ระบบตรวจเวลาที่ซ้อนกันก่อนบันทึก |
+| **AppSheet voting & score tally**<br>Built · พัฒนาแล้ว | Collects votes and shows totals in one view, saving the organiser a manual count.<br>รวบรวมคำตอบและสรุปคะแนนในหน้าเดียว ผู้จัดจึงตรวจผลได้โดยไม่ต้องนับทีละคำตอบ |
+| **LINE Bot × Google Drive**<br>Workflow designed · ออกแบบขั้นตอนแล้ว | Sends links from an organised Drive folder back into LINE so people can retrieve the file they need.<br>จัดไฟล์ไว้ในโฟลเดอร์ Drive แล้วส่งลิงก์กลับเข้า LINE ช่วยให้ผู้ใช้หาไฟล์เจอโดยไม่ต้องไล่ย้อนหลายแชท |
+| **AI-assisted meeting preparation**<br>Exploring · กำลังทดลอง | Exploring how AI can help with the work that goes into preparing a meeting.<br>กำลังทดลองใช้ AI ช่วยงานเตรียมประชุม |
 | **Price Ticker Overlay**<br>Desktop walkthrough · มีภาพตัวอย่างบนเดสก์ท็อป | A floating strip keeps selected prices in view while you work in another app.<br>แถบราคาลอยบนหน้าจอช่วยให้ติดตามสินทรัพย์ที่เลือกได้โดยไม่ต้องสลับกลับไปดูกราฟ |
 
 [See the walkthroughs and screenshots · ดูตัวอย่างการใช้งานและภาพหน้าจอ](https://kamphon-portfolio.kamphon203.workers.dev/#projects)
@@ -59,6 +74,7 @@ Employees can clock in, read payslips and request leave in one place. Before a r
 
 | Website · เว็บไซต์ | What visitors can do · ใช้ทำอะไร |
 | --- | --- |
+| [Kamphon Portfolio](https://kamphon-portfolio.kamphon203.workers.dev/) | Browse bilingual case studies and walkthroughs. A content manager lets me update the copy and images as projects evolve.<br>ดูกรณีศึกษาและภาพสาธิตได้สองภาษา ผมอัปเดตเนื้อหาและภาพผ่านระบบจัดการพอร์ตได้เมื่อแต่ละงานมีความคืบหน้า |
 | [Feedback Peaker](https://peakervillage.space-z.ai/#/) | Report a local issue, find it on a map and follow its status.<br>แจ้งปัญหาในชุมชน ดูตำแหน่งบนแผนที่ และติดตามสถานะ |
 | [Prime x Legal](https://kamphon203.wixsite.com/prime-x-legal) | Find property-management and legal services and request a consultation.<br>ดูบริการบริหารนิติบุคคลและกฎหมาย พร้อมช่องทางขอคำปรึกษา |
 | [Prime Property Group](https://prime-property-group.my.canva.site/prime-property-group-co-ltd) | Explore management, accounting and maintenance services in a single Canva site.<br>ดูขอบเขตงานบริหาร บัญชี และบำรุงรักษาอสังหาฯ ได้ในหน้าเดียว |
@@ -69,7 +85,14 @@ Employees can clock in, read payslips and request leave in one place. Before a r
 
 </details>
 
-**Early stage · เพิ่งเริ่มต้น**　`widget-marker-trader` is awaiting its first commit. สร้าง repo แล้วและยังไม่มีคอมมิตแรก
+<details>
+<summary><strong>Published short videos · คลิปสั้นด้านอสังหาฯ ที่เผยแพร่แล้ว</strong></summary>
+
+- [Noisy neighbours and the property manager’s role · เพื่อนบ้านเสียงดัง นิติบุคคลช่วยอะไรได้บ้าง](https://drive.google.com/file/d/1MTxCRRwX0IpQMfCXEK50A_ml32mVRnds/view)
+- [The debt-clearance certificate · ใบปลอดหนี้](https://drive.google.com/file/d/14vRG2JB0gA7CNiw8Kq0ZZ80chWsx1li7/view)
+- [What can hold up a home sale? · จะขายบ้านแต่ขายไม่ได้ ติดอะไรนะ](https://drive.google.com/file/d/1b4BsMabp4SFESSE0oygtX04QWHH3gu9w/view)
+
+</details>
 
 ---
 
