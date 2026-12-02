@@ -36,13 +36,15 @@ Players check prices and book from the chat. The booking flow checks for overlap
 
 ## MarkerTrader Widget Studio
 
+[![Marker Trader · Red panda gold widget and snow leopard FX widget · วิดเจ็ตราคาทองและค่าเงิน](assets/marker-trader-cover.webp)](https://github.com/Safeiooi/widget-marker-trader)
+
 **Live web studio · Free Windows download · เปิดใช้บนเว็บและดาวน์โหลด Windows ได้ฟรี**
 
 Pick an asset, choose a red panda or snow leopard, and give price moves their own visual effects. Keep the widget on your desktop while you work, or open the market overview to see the chart and watchlist together.
 
 เลือกสินทรัพย์ที่อยากติดตาม แต่งวิดเจ็ตด้วยแพนด้าแดงหรือเสือดาวหิมะ แล้วตั้งเอฟเฟกต์แยกตอนราคาขึ้นและลงได้ วางวิดเจ็ตไว้บนเดสก์ท็อประหว่างทำงาน หรือเปิดหน้าภาพรวมตลาดเพื่อดูกราฟพร้อมรายการที่ติดตาม
 
-[Open Widget Studio · แต่งวิดเจ็ตบนเว็บ](https://marker-trader-studio.vercel.app/)　·　[Free Windows x64 download (.exe) · ดาวน์โหลดฟรี](https://marker-trader-studio.vercel.app/downloads/MarkerTrader-Windows-x64.exe)
+[Open Widget Studio · แต่งวิดเจ็ตบนเว็บ](https://marker-trader-studio.vercel.app/)　·　[Free Windows x64 download (.exe) · ดาวน์โหลดฟรี](https://marker-trader-studio.vercel.app/downloads/MarkerTrader-Windows-x64.exe)　·　[Source & gallery · ซอร์สและภาพหน้าจอ](https://github.com/Safeiooi/widget-marker-trader)
 
 <a href="https://marker-trader-studio.vercel.app/"><img src="assets/marker-trader-studio.webp" width="780" alt="MarkerTrader Widget Studio with an NVDA red panda widget and appearance controls · หน้าปรับแต่งวิดเจ็ตแพนด้าแดงสำหรับติดตามราคา NVDA" /></a>
 
