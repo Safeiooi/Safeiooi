@@ -6,7 +6,7 @@ I build web apps, desktop widgets and workflow tools. My team tools help people 
 
 สวัสดีครับ ผมทำเว็บแอป วิดเจ็ตเดสก์ท็อป และเครื่องมือช่วยลดงานซ้ำ เครื่องมือที่ผมทำช่วยให้ทีมค้นคำตอบจากคู่มือ และช่วยให้ลูกค้าจองสนามได้จากแชท LINE
 
-**[Explore my portfolio · ดูพอร์ตและภาพผลงาน](https://kamphon-portfolio.kamphon203.workers.dev/#projects)**
+**[Explore my portfolio · ดูพอร์ตและภาพผลงาน](https://kamphon-portfolio.kamphon203.workers.dev/#projects)**　·　**[44 GitHub Copilot prompts · คำสั่งสร้างแอป ไอคอน และภาพผลงาน](https://github.com/Safeiooi/Safeiooi/blob/main/copilot/README.md)**
 
 ## Knowledge & automation · เครื่องมือค้นความรู้และลดงานซ้ำ
 
