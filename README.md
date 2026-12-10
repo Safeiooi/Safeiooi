@@ -43,6 +43,8 @@ I start with the real problem, map the steps, then connect the right tools — R
 
 ## Featured work · ผลงานเด่น
 
+**work flow of Application** — บทเรียนภาษาไทยที่กดเล่นและหยุดดูเส้นทางของออเดอร์ได้ ตั้งแต่หน้าจอผู้ใช้ ผ่าน API และ SQL จนได้เลขยืนยัน พร้อมเนื้อหา 3 ระดับและบทเรียนละเอียด 28 จังหวะ · [ลองเล่น](https://work-flow-of-application.vercel.app/) · [ซอร์สโค้ด](https://github.com/Safeiooi/work-flow-of-Application)
+
 <table>
   <tr>
     <td width="50%" valign="top">
