@@ -45,6 +45,8 @@ I start with the real problem, map the steps, then connect the right tools — R
 
 **work flow of Application** — บทเรียนภาษาไทยที่กดเล่นและหยุดดูเส้นทางของออเดอร์ได้ ตั้งแต่หน้าจอผู้ใช้ ผ่าน API และ SQL จนได้เลขยืนยัน พร้อมเนื้อหา 3 ระดับและบทเรียนละเอียด 28 จังหวะ · [ลองเล่น](https://work-flow-of-application.vercel.app/) · [ซอร์สโค้ด](https://github.com/Safeiooi/work-flow-of-Application)
 
+[![ภาพจากเว็บจริง ข้อมูลออเดอร์วิ่งจากผู้ใช้ผ่าน API ไปฐานข้อมูล แล้วเลขยืนยัน A1042 กลับมาที่หน้าจอ](https://raw.githubusercontent.com/Safeiooi/work-flow-of-Application/main/docs/workflow-demo.gif)](https://work-flow-of-application.vercel.app/)
+
 <table>
   <tr>
     <td width="50%" valign="top">
