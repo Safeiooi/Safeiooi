@@ -47,6 +47,10 @@ I start with the real problem, map the steps, then connect the right tools — R
 
 [![ภาพจากเว็บจริง ข้อมูลออเดอร์วิ่งจากผู้ใช้ผ่าน API ไปฐานข้อมูล แล้วเลขยืนยัน A1042 กลับมาที่หน้าจอ](https://raw.githubusercontent.com/Safeiooi/work-flow-of-Application/main/docs/workflow-demo.gif)](https://work-flow-of-application.vercel.app/)
 
+[ลองเล่นห้องทดลองแอป 3D](https://work-flow-of-application.vercel.app/atlas.html#cases) · จากการโอนเงินสู่การเปิดไฟ ดูคำสั่งที่ฮับส่งให้หลอดและสถานะจริงที่หลอดตอบกลับก่อนสวิตช์บนหน้าจอเปลี่ยน
+
+[![สลับจากธนาคารไปสมาร์ตโฮม แล้วหยุดอ่านข้อมูลทั้งสี่ช่วง](https://raw.githubusercontent.com/Safeiooi/work-flow-of-Application/main/docs/atlas-demo.gif)](https://work-flow-of-application.vercel.app/atlas.html#cases)
+
 <table>
   <tr>
     <td width="50%" valign="top">
