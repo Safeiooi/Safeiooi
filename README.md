@@ -54,11 +54,13 @@ I start with the real problem, map the steps, then connect the right tools — R
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai"><img src="assets/featured/asc-hub.webp" alt="ASC Hub AI workspace asking what to search or analyse · หน้าถาม AI ของ ASC Hub"></a>
-      <h3>ASC Hub · AI knowledge assistant</h3>
-      <sub><b>Team sign-in · ใช้ภายในทีม</b> · Next.js · Supabase · RAG · OCR</sub>
-      <p>Support staff ask a question and get an answer from the team’s manuals, with a citation they can open to check it. The ASCZai implementation also reads Thai and English text in screenshots.<br>ทีมซัพพอร์ตถามแล้วได้คำตอบจากคู่มือของทีม พร้อมแหล่งอ้างอิงให้เปิดตรวจ และอ่านข้อความไทย–อังกฤษจากภาพหน้าจอได้</p>
-      <a href="https://github.com/Safeiooi/ASCZai">Source (ASCZai)</a> · <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai">Walkthrough video</a>
+      <a href="https://asc-hub-cloudflare.kansukeijiro.workers.dev/"><img src="assets/featured/asc-hub.webp" alt="ASC HUB · ถาม AI จากคู่มือและไฟล์แนบ"></a>
+      <h3><a href="https://asc-hub-cloudflare.kansukeijiro.workers.dev/">ASC HUB · ผู้ช่วยค้นความรู้สำหรับทีมซัพพอร์ต</a></h3>
+      <sub>Team sign-in · ต้องเข้าสู่ระบบ · Hybrid Search · OCR</sub>
+      <p>Ask a question about a manual or scanned PDF and open the source behind each answer.<br>ค้นคู่มือได้ทั้งด้วยคำและความหมาย หรือแนบ PDF และภาพหน้าจอให้ AI ตอบจากข้อความ OCR พร้อมเปิดต้นฉบับตรวจทีละข้อ</p>
+      <p><b>14 ธ.ค. 2569</b> เพิ่มแคชผลค้นที่เข้ารหัสและตรวจสิทธิ์ทุกครั้ง ให้ Groq ตอบก่อน แล้วเรียก OpenRouter เมื่อเจอ 429 หรือยังไม่มีข้อความใน 2 วินาที</p>
+      <p><b>5.25 → 3.55 วินาที</b> เวลาตอบครบเฉลี่ยลดลง 32% เทียบกับการเรียกสองบริการพร้อมกัน<br><sub>ทดสอบบนเว็บจริงด้วยคำถามเดียวกัน เฉลี่ยเฉพาะรอบที่ AI ตอบสำเร็จ เดิม 3 จาก 4 รอบ รุ่นใหม่ 3 จาก 3 รอบ</sub></p>
+      <a href="https://asc-hub-cloudflare.kansukeijiro.workers.dev/"><b>เปิด ASC HUB ↗</b></a> · <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai">ดูวิดีโอสาธิต</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://siamnext-people.vercel.app/?mode=demo"><img src="assets/featured/siamnext-people.webp" alt="SiamNext People HR dashboard with headcount and leave requests · หน้าภาพรวม HR"></a>
@@ -110,7 +112,6 @@ I start with the real problem, map the steps, then connect the right tools — R
 | --- | --- |
 | [**widget-marker-trader**](https://github.com/Safeiooi/widget-marker-trader) | Web studio for price widgets plus a floating Windows widget.<br>สตูดิโอแต่งวิดเจ็ตราคาบนเว็บ และวิดเจ็ตลอยบน Windows |
 | [**siamnext-people**](https://github.com/Safeiooi/siamnext-people) | HR system for attendance, leave, payroll and hiring, with a sample-data demo.<br>ระบบ HR ลงเวลา ลา เงินเดือน และสรรหา พร้อมเดโมข้อมูลตัวอย่าง |
-| [**ASCZai**](https://github.com/Safeiooi/ASCZai) | RAG assistant with citations, Thai OCR, provider switching and daily quotas.<br>ผู้ช่วย AI แบบ RAG พร้อมแหล่งอ้างอิง OCR ภาษาไทย สลับผู้ให้บริการ AI และโควตารายวัน |
 | [**Myproject** · Helpdesk Dashboard](https://github.com/Safeiooi/Myproject) | A single-file, offline ticket tracker for small support teams.<br>แดชบอร์ดติดตามเคสซัพพอร์ตแบบไฟล์เดียว ใช้งานออฟไลน์ได้ |
 | [**44 Copilot prompts**](copilot/README.md) | Ready-to-copy briefs for dashboards, Windows tools, mini apps and visuals.<br>คลังคำสั่งพร้อมคัดลอกสำหรับสร้างแดชบอร์ด เครื่องมือ Windows แอปเล็ก และภาพประกอบ |
 
