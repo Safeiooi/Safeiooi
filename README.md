@@ -53,6 +53,34 @@ Ask about a manual or a scanned PDF. See the steps, screenshots and source links
 
 [**เปิด ASC HUB ↗**](https://asc-hub-cloudflare.kansukeijiro.workers.dev/) · ต้องเข้าสู่ระบบ · [ดูโปสเตอร์ขนาดเต็ม](assets/featured/asc-hub-results.webp) · [วิดีโอสาธิต](https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai)
 
+**ASC HUB กับ NotebookLM ต่างกันอย่างไรเมื่อคู่มือมีภาพ**
+
+เมื่อ[นำเข้าหน้าเว็บผ่าน URL](https://support.google.com/gemininotebook/answer/16215270?hl=en) NotebookLM อ่านเฉพาะข้อความ จึงไม่มีภาพที่ฝังในหน้าเว็บให้ดึงมาแสดง แต่[อ้างอิงภาพจากแหล่งที่รองรับได้](https://support.google.com/gemininotebook/answer/16179559?hl=en) ส่วน ASC HUB เก็บภาพคู่มือไว้กับเอกสารให้เปิดดูจากคำตอบได้เลย
+
+**ดาวน์โหลดเอกสารโครงการ**
+
+[เปรียบเทียบ 50 แหล่งข้อมูล (Word)](https://raw.githubusercontent.com/Safeiooi/Safeiooi/main/assets/asc-hub/comparison-50-sources-th.docx) · [ข้อเสนอโครงการฉบับเต็ม (Word)](https://raw.githubusercontent.com/Safeiooi/Safeiooi/main/assets/asc-hub/master-proposal-th.docx) · [สไลด์นำเสนอ (PowerPoint)](https://raw.githubusercontent.com/Safeiooi/Safeiooi/main/assets/asc-hub/presentation-th.pptx)
+
+<details>
+<summary>ตารางเปรียบเทียบข้อจำกัดของ NotebookLM กับ ASC HUB</summary>
+
+เอกสารเดือนตุลาคม 2569 ศึกษากรณีที่ทีมใช้เว็บไซต์ Google Sites และ Google Sheets รวม 50 แหล่ง ตารางนี้แยกประสบการณ์ในโครงการออกจากข้อจำกัดที่ Google ระบุไว้
+
+| ประเด็น | NotebookLM (Gemini Notebook) | ASC HUB |
+| --- | --- | --- |
+| เวลารอ | รายงานเดิมบันทึกไว้ 2–5 นาทีต่อคำถาม เมื่อค้นจาก 50 แหล่งช่วงที่มีผู้ใช้มาก | ตอบครบเฉลี่ย 3.55 วินาที จากการถามคำถามเดิม 3 รอบบนเว็บจริง |
+| ภาพในคำตอบ | ครั้งที่ทดลองรอเกือบ 5 นาทีและไม่ได้ภาพกลับมา การนำเข้า URL ไม่ดึงรูปจากหน้าเว็บ | ตัวอย่างในโปสเตอร์แสดงภาพคู่มือ 2 รูป พร้อมข้อความอ้างอิง 6 รายการ |
+| ขอบเขตการค้น | [แผนฟรี 50 แหล่งต่อสมุด แผน Plus 100 และ Pro 300](https://support.google.com/gemininotebook/answer/16213268?hl=en) ไม่นับโน้ต | ค้นในคลังตามสิทธิ์ แล้วเลือกข้อความอ้างอิงสูงสุด 6 รายการต่อคำถามส่งให้ AI |
+| ไฟล์และข้อความ | [สูงสุด 500,000 คำต่อแหล่ง และ 200 MB ต่อไฟล์อัปโหลด](https://support.google.com/gemininotebook/answer/16269187?hl=en) ส่วน [Google Sheets จำกัด 100,000 โทเคน](https://support.google.com/gemininotebook/answer/16215270?hl=en) | ช่องถาม AI รับได้ 5 ไฟล์ต่อคำถาม ไฟล์ละไม่เกิน 20 MB ข้อความรวมไม่เกิน 100,000 ตัวอักษร |
+| เมื่อแก้คู่มือ | ไฟล์จาก [Google Drive ซิงก์ทุกไม่กี่นาที](https://support.google.com/gemininotebook/answer/16215270?hl=en) และสั่งซิงก์เองได้ | เมื่อเพิ่มหรือแก้เอกสารในคลัง ระบบเข้าคิวสร้างเวกเตอร์ใหม่อัตโนมัติและตรวจสิทธิ์ก่อนเปิดอ่าน |
+| โควตา AI | [คิดตามภาระประมวลผล](https://support.google.com/gemininotebook/answer/17670842) โควตารีเฟรชทุก 5 ชั่วโมงจนถึงเพดานรายสัปดาห์ จึงรับประกัน 100 คำถามต่อคนต่อวันไม่ได้ | จำกัด 12 คำขอต่อนาทีต่อบัญชี โมเดลกลางมีโควตาร่วมและขึ้นกับผู้ให้บริการด้วย |
+
+**วิธีอ่านผล** เวลาทั้งสองระบบมาจากคนละช่วงและคนละเงื่อนไข จึงใช้ตัวเลข 32% และ 50% เปรียบเทียบเฉพาะ ASC HUB สองรุ่น เป้าหมายรองรับผู้ใช้พร้อมกัน 10–30 คนและต้นทุนในไฟล์แนบเป็นสมมติฐานของข้อเสนอ
+
+อ่านเพิ่มเติมในเอกสารเปรียบเทียบหัวข้อ 4.2–4.3 ข้อเสนอโครงการบทที่ 2 และสไลด์ที่ 5
+
+</details>
+
 <details>
 <summary>ผลทดสอบบนเว็บจริงและวิธีทำงาน · 14 ธ.ค. 2569</summary>
 
@@ -69,7 +97,7 @@ Ask about a manual or a scanned PDF. See the steps, screenshots and source links
 
 ระบบค้นทั้งคำและความหมาย เก็บอันดับผลค้นในแคชเข้ารหัสแยกบัญชี และตรวจสิทธิ์ก่อนเปิดเนื้อหาทุกครั้ง แชตปกติเรียก Groq ก่อน ถ้าพบ 429 หรือผ่านไป 2 วินาทีแล้วยังไม่มีข้อความ จึงเรียก OpenRouter มาช่วย
 
-ภาพสาธิตในโปสเตอร์มาจากอีกคำถามหนึ่งเรื่องขั้นตอนสร้างใบเสนอราคา ส่วนเวลาเกือบ 5 นาทีของ NotebookLM มาจากประสบการณ์ส่วนตัวคนละครั้งกับการทดสอบนี้
+ภาพสาธิตในโปสเตอร์มาจากอีกคำถามหนึ่งเรื่องขั้นตอนสร้างใบเสนอราคา ส่วนคำถามเรื่องส่งใบเสนอราคาทางอีเมลใช้เวลา 68 วินาทีก่อนหมดเวลาและแสดงผลค้นแทน ทั้งสองคำถามอยู่นอกชุดจับเวลาข้างต้น
 
 [![หน้าเริ่มต้นของ ASC HUB สำหรับถามคำถามและแนบไฟล์](assets/featured/asc-hub.webp)](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)
 
