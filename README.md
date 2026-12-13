@@ -43,6 +43,40 @@ I start with the real problem, map the steps, then connect the right tools — R
 
 ## Featured work · ผลงานเด่น
 
+### [ASC HUB · ผู้ช่วย AI สำหรับทีมซัพพอร์ต](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)
+
+Ask about a manual or a scanned PDF. See the steps, screenshots and source links in one answer.
+
+เวลาลูกค้าถามว่า “สร้างใบเสนอราคาตรงไหน” ทีมซัพพอร์ตเปิดดูขั้นตอน ภาพหน้าจอ และคู่มือต้นฉบับได้จากคำตอบเดียว ถ้ามีไฟล์ PDF หรือภาพหน้าจออยู่แล้ว ก็แนบให้ AI ตอบจากข้อความที่ OCR อ่านได้ทันที
+
+[![ASC HUB แสดงขั้นตอนพร้อมภาพจากคู่มือ 2 รูปและอ้างอิง 6 รายการ เวลาตอบครบเฉลี่ยในการทดสอบลดจาก 5.25 เป็น 3.55 วินาที เทียบกับรุ่นเดิม](assets/featured/asc-hub-results.webp)](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)
+
+[**เปิด ASC HUB ↗**](https://asc-hub-cloudflare.kansukeijiro.workers.dev/) · ต้องเข้าสู่ระบบ · [ดูโปสเตอร์ขนาดเต็ม](assets/featured/asc-hub-results.webp) · [วิดีโอสาธิต](https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai)
+
+<details>
+<summary>ผลทดสอบบนเว็บจริงและวิธีทำงาน · 14 ธ.ค. 2569</summary>
+
+**คำถามที่ใช้จับเวลา** “สร้างใบเสนอราคาไม่ได้ ต้องตรวจสอบอะไรบ้าง” เริ่มแชตใหม่ทุกครั้ง ได้อ้างอิง 6 รายการเท่ากัน รวมผลจากการค้นด้วยเวกเตอร์ 3 รายการ
+
+| สิ่งที่วัด | เรียกสองบริการพร้อมกัน | เรียก Groq ก่อนและใช้แคช |
+| --- | ---: | ---: |
+| รอบที่ AI ตอบสำเร็จ | 3 จาก 4 | 3 จาก 3 |
+| กดส่งจนเห็นข้อความแรกโดยประมาณ | 4.28 วินาที | 2.54 วินาที |
+| กดส่งจนตอบครบ | 5.25 วินาที | **3.55 วินาที** |
+| โทเคนขาเข้าโดยประมาณต่อคำถาม | 6,738 | **3,369** |
+
+เวลาเฉลี่ยมาจากรอบที่ตอบสำเร็จเท่านั้น รุ่นเดิมมีอีกหนึ่งรอบที่แสดงผลค้นแทนคำตอบ ปริมาณโทเคนประเมินจากข้อความที่ส่งให้แต่ละบริการ ยอดเรียกเก็บจริงอาจต่างออกไป
+
+ระบบค้นทั้งคำและความหมาย เก็บอันดับผลค้นในแคชเข้ารหัสแยกบัญชี และตรวจสิทธิ์ก่อนเปิดเนื้อหาทุกครั้ง แชตปกติเรียก Groq ก่อน ถ้าพบ 429 หรือผ่านไป 2 วินาทีแล้วยังไม่มีข้อความ จึงเรียก OpenRouter มาช่วย
+
+ภาพสาธิตในโปสเตอร์มาจากอีกคำถามหนึ่งเรื่องขั้นตอนสร้างใบเสนอราคา ส่วนเวลาเกือบ 5 นาทีของ NotebookLM มาจากประสบการณ์ส่วนตัวคนละครั้งกับการทดสอบนี้
+
+[![หน้าเริ่มต้นของ ASC HUB สำหรับถามคำถามและแนบไฟล์](assets/featured/asc-hub.webp)](https://asc-hub-cloudflare.kansukeijiro.workers.dev/)
+
+</details>
+
+---
+
 **work flow of Application** — บทเรียนภาษาไทยที่กดเล่นและหยุดดูเส้นทางของออเดอร์ได้ ตั้งแต่หน้าจอผู้ใช้ ผ่าน API และ SQL จนได้เลขยืนยัน พร้อมเนื้อหา 3 ระดับและบทเรียนละเอียด 28 จังหวะ · [ลองเล่น](https://work-flow-of-application.vercel.app/) · [ซอร์สโค้ด](https://github.com/Safeiooi/work-flow-of-Application)
 
 [![ภาพจากเว็บจริง ข้อมูลออเดอร์วิ่งจากผู้ใช้ผ่าน API ไปฐานข้อมูล แล้วเลขยืนยัน A1042 กลับมาที่หน้าจอ](https://raw.githubusercontent.com/Safeiooi/work-flow-of-Application/main/docs/workflow-demo.gif)](https://work-flow-of-application.vercel.app/)
@@ -53,17 +87,10 @@ I start with the real problem, map the steps, then connect the right tools — R
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://asc-hub-cloudflare.kansukeijiro.workers.dev/"><img src="assets/featured/asc-hub.webp" alt="ASC HUB · ถาม AI จากคู่มือและไฟล์แนบ"></a>
-      <h3><a href="https://asc-hub-cloudflare.kansukeijiro.workers.dev/">ASC HUB · ผู้ช่วยค้นความรู้สำหรับทีมซัพพอร์ต</a></h3>
-      <sub>Team sign-in · ต้องเข้าสู่ระบบ · Hybrid Search · OCR</sub>
-      <p>Ask a question about a manual or scanned PDF and open the source behind each answer.<br>ค้นคู่มือได้ทั้งด้วยคำและความหมาย หรือแนบ PDF และภาพหน้าจอให้ AI ตอบจากข้อความ OCR พร้อมเปิดต้นฉบับตรวจทีละข้อ</p>
-      <p><b>14 ธ.ค. 2569</b> เพิ่มแคชผลค้นที่เข้ารหัสและตรวจสิทธิ์ทุกครั้ง ให้ Groq ตอบก่อน แล้วเรียก OpenRouter เมื่อเจอ 429 หรือยังไม่มีข้อความใน 2 วินาที</p>
-      <p><b>5.25 → 3.55 วินาที</b> เวลาตอบครบเฉลี่ยลดลง 32% เทียบกับการเรียกสองบริการพร้อมกัน<br><sub>ทดสอบบนเว็บจริงด้วยคำถามเดียวกัน เฉลี่ยเฉพาะรอบที่ AI ตอบสำเร็จ เดิม 3 จาก 4 รอบ รุ่นใหม่ 3 จาก 3 รอบ</sub></p>
-      <a href="https://asc-hub-cloudflare.kansukeijiro.workers.dev/"><b>เปิด ASC HUB ↗</b></a> · <a href="https://kamphon-portfolio.kamphon203.workers.dev/projects?category=ai">ดูวิดีโอสาธิต</a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="middle">
       <a href="https://siamnext-people.vercel.app/?mode=demo"><img src="assets/featured/siamnext-people.webp" alt="SiamNext People HR dashboard with headcount and leave requests · หน้าภาพรวม HR"></a>
+    </td>
+    <td width="50%" valign="middle">
       <h3>SiamNext People · HR system</h3>
       <sub><b>Live demo · มีเดโมให้ลอง</b> · React · TypeScript · SQLite</sub>
       <p>Employees clock in at the office or from home, request leave and view payslips. Before a request reaches HR, the form counts working days and checks overlaps and remaining leave.<br>พนักงานลงเวลา ยื่นลา และดูสลิปเงินเดือนในที่เดียว ระบบเช็กวันทำงาน วันลาซ้อน และสิทธิ์คงเหลือก่อนส่งให้ HR</p>
